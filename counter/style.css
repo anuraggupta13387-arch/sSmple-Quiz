@@ -1,0 +1,30 @@
+
+body {
+
+    text-align: center;
+    background-color: lightgray;
+    font-family: Arial;
+}
+
+/* Main container ki styling */
+.container {
+    margin-top: 100px;
+}
+
+
+h1 {
+    font-size: 40px;
+}
+
+
+#count {
+    font-size: 60px;
+}
+
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 20px;
+    cursor: pointer;
+}
